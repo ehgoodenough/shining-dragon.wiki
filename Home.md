@@ -12,4 +12,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - Keep each other in check when it comes to scoping. We need to keep the scope extremely limited if we want to create levels and have any degree of polish.
 
+- Use an object's center for its local origin.
+
 - PUT YOUR BEST PROCESSES HERE
