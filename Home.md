@@ -10,4 +10,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - To improve readability of an object's Update() function, compartmentalize functionality into separate functions. This approach also helps protect us from unintended side effects when editing and forces us to be more organized.
 
+- Keep each other in check when it comes to scoping. We need to keep the scope extremely limited if we want to create levels and have any degree of polish.
+
 - PUT YOUR BEST PROCESSES HERE
