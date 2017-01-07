@@ -14,4 +14,8 @@ This is our wiki for Global Game Jam 2017!!
 
 - Use an object's center for its local origin.
 
+- Don't clutter the scene when instantiating objects; give them a parent, so it's easier to inspect the scene hierarchy while the game is running.
+
+- If an object doesn't need a position, like invisible managers, set it's position to `0, 0, 0`.
+
 - PUT YOUR BEST PROCESSES HERE
