@@ -8,7 +8,7 @@ This is our wiki for Global Game Jam 2017!!
 
 - Don't break the CloudBuild. We'll be building on every commit. If you break the build, you are responsible for fixing it. CloudBuild is responsible for compiling our game for multiple platforms.
 
-- To improve readability of an object's Update() function, compartmentalize functionality into separate functions. This approach also helps protect us from unintended side effects when editing and forces us to be more organized.
+- To improve readability of an object's `.Update()` function, compartmentalize functionality into separate functions. This approach also helps protect us from unintended side effects when editing and forces us to be more organized.
 
 - Keep each other in check when it comes to scoping. We need to keep the scope extremely limited if we want to create levels and have any degree of polish.
 
