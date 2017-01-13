@@ -18,4 +18,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - If an object doesn't need a position, like invisible managers, set it's position to `0, 0, 0`.
 
+- Don't dump your files in the `Assets` root directory; separate them into their own sub-directories.
+
 - PUT YOUR BEST PROCESSES HERE
