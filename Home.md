@@ -20,4 +20,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - Don't dump your files in the `Assets` root directory; separate them into their own sub-directories.
 
+- No cluttering the console; after you're done debugging, be sure to remove your `Debug.Log` calls.
+
 - PUT YOUR BEST PROCESSES HERE
