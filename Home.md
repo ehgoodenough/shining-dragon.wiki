@@ -22,4 +22,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - No cluttering the console; after you're done debugging, be sure to remove your `Debug.Log` calls.
 
+- Your "Game" tab should be set to "Standalone" resolution.
+
 - PUT YOUR BEST PROCESSES HERE
