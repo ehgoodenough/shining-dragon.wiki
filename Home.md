@@ -24,4 +24,6 @@ This is our wiki for Global Game Jam 2017!!
 
 - Your "Game" tab should be set to "Standalone" resolution.
 
+- Initially for your scene you will need to copy the "HealthBarHolder" canvas into your scene; if it's a prefab the glow effects can't be added. The canvas does not usually get updated so you can rely on the inner-prefabs updating automatically after that.
+
 - PUT YOUR BEST PROCESSES HERE
